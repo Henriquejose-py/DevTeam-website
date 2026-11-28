@@ -1,3 +1,4 @@
+
 # DevTeam
 
 Website oficial da DevTeam.
@@ -16,8 +17,7 @@ Website oficial da DevTeam.
 - robots.txt
 
 ## Objectivo
-Apresentar os serviços, projectos e equipa
-da DevTeam.
+Apresentar os serviços, projectos e equipa da DevTeam.
 
 ## Autores
 DevTeam
