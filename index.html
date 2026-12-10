@@ -11,6 +11,7 @@
      content="Transformamos ideias em experiências e soluções digitais.">
     <meta property="og:image" content="URL-ABSOLUTO-DA-IMAGEM">
     <meta property="og:url" content="URL-OFICIAL-DO-SITE">
+    <meta property="og:SITE_NAME" content="">
     <!-- FIM Open Grafics -->
     
     <!-- INICIO SEO -->
@@ -23,6 +24,7 @@
     <title>DevTeam | desenvolvimento web e soluções digitais</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="icon" href="./acessos/icon/image.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 </head>
 <body>
     <header class="cabeca">
@@ -35,7 +37,6 @@
                 <li><a href="#sobre">Sobre nos</a></li>
                 <li><a href="#servico">Serviços</a></li>
                 <li><a href="#promocoes">Prmoções</a></li>
-                <li><a href="#portifolio">Portifolio</a></li>
                 <li><a href="#equipe">Equipe</a></li>
                 <li><a href="#faq">FAQ</a></li>
                 <li><a href="#contactos">Contactos</a></li>
@@ -219,8 +220,8 @@
                     </div>
                     <div class="member-social">
                         <a href=""><img src="./acessos/icon/instagram (2).png" alt="instagram" width="24"></a>
-                        <a href="linkedin.com/in/raul-dombaxi-a21a14431"><img src="acessos/icon/linkedin.png" alt="Linkedin" width="24"></a>
-                        <a href="github.com/Raúl-Dombaxi16⁠￼"><img src="./acessos/icon/github-sign.png" alt="GitHub" width="24"></a>
+                        <a href="https://www.linkedin.com/in/raul-dombaxi-a21a14431"><img src="acessos/icon/linkedin.png" alt="Linkedin" width="24"></a>
+                        <a href="https://github.com/Raul-Dombaxi16"><img src="./acessos/icon/github-sign.png" alt="GitHub" width="24"></a>
                     </div>
                 </article>
             </div>
@@ -384,7 +385,7 @@
             <div class="footer-sociais">
                 <ul>
                     <li><a href=""><img src="./acessos/icon/linkedin.png" alt="" width="40"></a></li>
-                    <li><a href=""><img src="./acessos/icon/github-sign.png" alt="" width="40"></a></li>
+                    <li style="background-color:#fff;"><a href=""><img src="./acessos/icon/github-sign.png" alt="" width="40"></a></li>
                     <li><a href=""><img src="./acessos/icon/instagram (2).png" alt="" width="40"></a></li>
                     <li><a href=""><img src="./acessos/icon/facebook.png" alt="" width="40"></a></li>
                 </ul>
@@ -392,9 +393,10 @@
         </div>
 
         <div class="direitos-autorais">
-            <p>&copy; DevTeam. Todos os direitos reservados</p>
+            <p><span id="data"></span>&copy; DevTeam. Todos os direitos reservados</p>
             <p>Pega visão, não pega feitiço</p>
         </div>
+        <script src="js/main.js"></script>
     </footer>
     
 </body>
